@@ -1,0 +1,2 @@
+# GIT- INTRO
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis tenetur ea voluptas, est ipsum quis a aut quaerat cupiditate sed dolor in necessitatibus mollitia culpa, nulla quia iste odit. Quaerat quibusdam velit dolor harum porro labore soluta et eos hic, architecto ipsam veniam expedita nobis voluptatibus illum tempora, voluptatum sunt?
